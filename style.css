@@ -1,0 +1,44 @@
+.hero {
+    background: url("asset/image/upscalemedia-transformed\ \(4\).jpeg") no-repeat center center;
+    background-size: cover;
+    padding-top: 30%;
+    padding-bottom: 30%;
+    color:rgb(246, 255, 248)
+}
+
+.project {
+    background-color: rgb(3, 36, 2);
+}
+
+* {
+    color: white;
+}
+
+
+#profile-section {
+  background: url("asset/image/ChatGPT\ Image\ 4\ Sep\ 2025\,\ 19.10.58.png")  center center;
+     background-size: cover;
+    padding-top: 20%;
+    padding-bottom: 10%;
+    color:rgb(246, 255, 248)
+}
+
+
+#profile-section .quote-card .card-header {
+  background-color: #295e1b; 
+  color: #fff;
+  font-weight: bold;
+}
+
+#profile-section{
+    background-color: #295e1b;
+}
+#skills {
+    background-color: #295e1b;
+}
+#contact {
+    background-color: #295e1b;
+}
+#footer {
+    background-color: #295e1b;
+}
